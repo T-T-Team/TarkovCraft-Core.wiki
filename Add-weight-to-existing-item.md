@@ -8,7 +8,7 @@ We only need the `kubejs/startup_scripts` directory as item modification happens
 # Modifying weight
 So we got KubeJS installed and prepared for modification, now we need to tell it which item we want to modify. For demonstration purposes we will modify weight for Apple item.
 
-I have prepared simple script which sets apple weight to 650g - you can take the entire content and paste it into the `main.js` file and it should work out of the box :)
+I have prepared simple script which sets apple weight to 650g - you can take the entire content and paste it into the `main.js` file and it should work without any additional modifications. Obviously this is only an example and you can add as many custom items as you want :)
 ```js
 // Log message into logs/kubejs/startup.log for debugging purposes
 console.log("Loading weight modification startup scripts...");
