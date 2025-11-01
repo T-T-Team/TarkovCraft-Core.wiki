@@ -11,7 +11,7 @@ So we got KubeJS installed and prepared for modification, now we need to tell it
 I have prepared simple script which sets apple weight to 650g - you can take the entire content and paste it into the `main.js` file and it should work without any additional modifications. Obviously this is only an example and you can add as many custom items as you want :)
 ```js
 // Log message into logs/kubejs/startup.log for debugging purposes
-console.log("Loading weight modification startup scripts...");
+console.log("Loading weight modification startup scripts");
 
 // imports - we need to import Integer as all weight components use int values
 const Integer = Java.loadClass("java.lang.Integer");
